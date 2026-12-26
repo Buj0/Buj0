@@ -3,10 +3,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=220&section=header&text=Bunjamin%20Dullovi&fontSize=42&fontColor=ffffff&desc=Software%20Developer&descAlignY=65" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Developer;Full-Stack+Development;Passionate+About+Technology;Building+Digital+Experiences;Always+Learning+and+Improving"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Developer;Passionate+About+Technology;Building+Digital+Experiences;Always+Learning+and+Improving"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://bunjamin-portfolio.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Buj0)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Buj0&color=2563eb&style=flat-square&label=Profile+Views)
 
