@@ -75,8 +75,8 @@ I enjoy exploring new technologies, challenging myself with complex problems and
 
 ---
 
-## 📊 GitHub Statistics
 <!-- 
+## 📊 GitHub Statistics
 <div align="center">
 
 
