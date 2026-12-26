@@ -79,7 +79,6 @@ I enjoy exploring new technologies, challenging myself with complex problems and
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Buj0&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Buj0&theme=github-dark-blue&hide_border=true)
 
@@ -89,15 +88,6 @@ I enjoy exploring new technologies, challenging myself with complex problems and
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Buj0&theme=github-compact&hide_border=true&area=true)
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
