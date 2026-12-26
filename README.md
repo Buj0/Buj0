@@ -1,60 +1,115 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=220&section=header&text=Bunjamin%20Dullovi&fontSize=42&fontColor=ffffff&desc=Software%20Developer&descAlignY=65"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=220&section=header&text=Bunjamin%20Dullovi&fontSize=42&fontColor=ffffff&desc=Software%20Developer&descAlignY=65" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Developer;Full+Stack+Development;Building+AI-Powered+Applications;Turning+Ideas+Into+Reality"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Developer;Full-Stack+Development;Passionate+About+Technology;Building+Digital+Experiences;Always+Learning+and+Improving"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://bunjamin-portfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Buj0)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Buj0&color=2563eb&style=flat-square&label=Profile+Views)
 
 </div>
 
-## About Me
+---
 
-Software Developer passionate about building modern web applications, AI-powered products and intuitive digital experiences.
+## 👨‍💻 About Me
 
-- Experience in frontend and full-stack development.
-- Previously contributed to Bus2Go through a team internship.
-- Currently building Calyx, an AI-powered calorie tracking application.
-- Open to software development opportunities and collaborations.
+I'm **Bunjamin Dullovi**, a Software Developer based in Skopje, North Macedonia, passionate about technology, problem-solving and creating meaningful digital experiences.
 
-## Technology Stack
+I have hands-on experience in software development, working with modern frontend and backend technologies to build functional, responsive and reliable applications.
+
+My approach goes beyond writing code. I focus on understanding problems, designing effective solutions and delivering products that combine functionality, performance and intuitive user experiences.
+
+Through professional experience, independent projects and university studies, I have developed strong technical, analytical and collaborative skills.
+
+I enjoy exploring new technologies, challenging myself with complex problems and continuously improving as a developer.
+
+### 🎯 Professional Focus
+
+- Full-stack software development
+- Modern and responsive web applications
+- Clean, scalable and maintainable architecture
+- API development and integration
+- Database management and backend systems
+- Application performance and security
+- User experience and interface development
+- Continuous learning and professional growth
+
+---
+
+## 🛠️ Technologies & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,nodejs,cs,dotnet,php,mysql,git,github,vercel,vscode&perline=9"/>
+### Languages
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,cs,php"/>
+
+### Frameworks & Libraries
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,dotnet,tailwind,bootstrap"/>
+
+### Databases & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,visualstudio,postman,vercel"/>
 
 </div>
 
-## Featured Projects
+---
+
+## 🚀 Featured Projects
 
 | Project | Description |
-|---------|-------------|
-| Calyx | AI-powered calorie tracking application |
-| Nisplan | Real estate web platform |
-| Bus2Go | Collaborative web development project |
-| Portfolio | Personal software development portfolio |
-
-## GitHub Statistics
+| :--- | :--- |
+| **Calyx** | Modern nutrition and calorie tracking application |
+| **Nisplan** | Real estate website and digital property platform |
+| **Bus2Go** | Collaborative professional web development project |
+| **Portfolio** | Personal software development portfolio |
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Buj0&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Buj0&theme=github-dark-blue&hide_border=true"/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Buj0&layout=compact&theme=github_dark&hide_border=true"/>
+[![Explore My Portfolio](https://img.shields.io/badge/Explore_My_Work-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://bunjamin-portfolio.vercel.app)
 
 </div>
 
-## Contribution Activity
+---
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Buj0&theme=github-compact&hide_border=true"/>
+## 📊 GitHub Statistics
 
 <div align="center">
 
-**Build. Learn. Improve. Repeat.**
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Buj0&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=100&section=footer"/>
+![GitHub Streak](https://streak-stats.demolab.com?user=Buj0&theme=github-dark-blue&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Buj0&layout=compact&theme=github_dark&hide_border=true)
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Buj0&theme=github-compact&hide_border=true&area=true)
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always open to professional opportunities, meaningful collaborations and conversations about software development and technology.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://bunjamin-portfolio.vercel.app)
+
+### Driven by curiosity. Focused on quality. Committed to growth.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=120&section=footer" width="100%"/>
 
 </div>
