@@ -82,7 +82,6 @@ I enjoy exploring new technologies, challenging myself with complex problems and
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Buj0&theme=github-dark-blue&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Buj0&layout=compact&theme=github_dark&hide_border=true)
 
 </div>
 
